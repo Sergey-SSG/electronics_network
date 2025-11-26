@@ -1,0 +1,29 @@
+[
+{
+  "model": "network.product",
+  "pk": 1,
+  "fields": {
+    "name": "iPhone 15",
+    "model": "A3090",
+    "release_date": "2023-09-22"
+  }
+},
+{
+  "model": "network.product",
+  "pk": 2,
+  "fields": {
+    "name": "Samsung Galaxy S24",
+    "model": "SM-S921",
+    "release_date": "2024-01-17"
+  }
+},
+{
+  "model": "network.product",
+  "pk": 3,
+  "fields": {
+    "name": "MacBook Air",
+    "model": "M3",
+    "release_date": "2024-03-04"
+  }
+}
+]
